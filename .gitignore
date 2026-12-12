@@ -1,0 +1,4 @@
+node_modules/
+/ffsquad/
+*.log
+.DS_Store
